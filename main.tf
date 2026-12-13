@@ -31,5 +31,5 @@ module "Prod_server" {
 
   ami_id        = var.ami_id
   instance_type = "t3.small"
-  instance_name = "Pre-Prod-Server"
+  instance_name = "Prod-Server"
 }
